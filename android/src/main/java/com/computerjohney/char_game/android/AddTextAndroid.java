@@ -111,7 +111,8 @@ public class AddTextAndroid implements AddText {
 
                 ByteBuffer buf;
                 //Pixmap pixmap = new Pixmap(w, h, Pixmap.Format.RGB888);
-                pixmap = ScreenUtils.getFrameBufferPixmap(0, 0, (int) w, (int) h);
+                //pixmap = ScreenUtils.getFrameBufferPixmap(0, 0, (int) w, (int) h);
+                pixmap = Pixmap.createFromFrameBuffer(0, 0, (int) w, (int) h);
 
                 buf = pixmap.getPixels();
                 Gdx.gl.glReadPixels(0, 0, w, h, GL20.GL_RGB, GL20.GL_UNSIGNED_BYTE, buf);

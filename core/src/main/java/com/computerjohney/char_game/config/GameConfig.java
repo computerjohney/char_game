@@ -6,10 +6,10 @@ public class GameConfig {
      * Created by goran on 22/08/2016.
      */
 
-        public static final float WIDTH = 480f; // pixels
-        public static final float HEIGHT = 800f; // pixels
+        public static final float WIDTH = 600f; // pixels
+        public static final float HEIGHT = 1000f; // pixels
 
-        public static final float HUD_WIDTH = 480f; // world units, small as they are
+        public static final float HUD_WIDTH = 480f; // world units, small as they are2400
         public static final float HUD_HEIGHT = 800f; //
 
         public static final float WORLD_WIDTH = 6.0f; // world units
@@ -31,8 +31,8 @@ public class GameConfig {
         //public static final float PLAYER_BOUNDS_RADIUS = 0.4f; // world units
         //public static final float PLAYER_SIZE = 2 * PLAYER_BOUNDS_RADIUS; // world units
 
-        public static final float BRICK_WIDTH = 3f; // world units
-        public static final float BRICK_HEIGHT = 0.5f; // world units
+        public static final float BRICK_WIDTH = 1.44f; // world units
+        public static final float BRICK_HEIGHT = 0.24f; // world units
 
         // thinking I've got a 3 pixel border I want around the block/brick, so need a 3 pixel buffer around the world
         // to prevent rendering border outside the world

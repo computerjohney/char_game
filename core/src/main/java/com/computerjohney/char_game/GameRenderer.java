@@ -17,6 +17,7 @@ import com.badlogic.gdx.math.Vector3;
 import com.badlogic.gdx.utils.Array;
 import com.badlogic.gdx.utils.Disposable;
 import com.badlogic.gdx.utils.viewport.FitViewport;
+import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 import com.computerjohney.char_game.assets.AssetDescriptors;
 import com.computerjohney.char_game.assets.AssetPaths;
@@ -80,7 +81,7 @@ public class GameRenderer implements Disposable {
 
         camera = new OrthographicCamera();
         // world units...
-        viewport = new FitViewport(GameConfig.WORLD_WIDTH, GameConfig.WORLD_HEIGHT, camera);
+        viewport = new FitViewport(GameConfig.WORLD_WIDTH, GameConfig.WORLD_HEIGHT,camera);
 
         renderer = new ShapeRenderer();
 
